@@ -9,7 +9,7 @@ spack:
   - intel-oneapi-compilers-classic@2021.10.0
   - intel-oneapi-compilers@2025.2.0
   - intel-oneapi-compilers@2025.3.2
-  - nvhpc
+  - nvhpc@26.5
   view: false
   concretizer:
     unify: false
